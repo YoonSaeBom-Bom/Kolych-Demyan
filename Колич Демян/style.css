@@ -1,0 +1,172 @@
+
+.h1{
+    text-align: center;
+}
+
+div{
+   
+    padding: 7px;
+    border-radius: 4px;
+}
+nav{
+    margin: 3px;
+    font-size: 19px;
+    padding: 15px 0;
+    margin: auto;
+  background: #27ae60;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  border-radius: 4px;
+
+}
+img{
+    max-width: 100%;
+    height: auto;
+    padding: 2px;
+}
+.back{
+    text-align: center;
+    font-size: 35px;
+}
+.p{
+    font-size: 22px;
+}
+.r{
+    font-size: 18px;
+}
+.nav1{
+     text-decoration: none;
+     border: 2px solid #739900 ;
+     background-color: #739900;
+     color: black;
+     border-radius: 3px;
+     padding: 5px;
+     transition: all 0,5s;
+     transition-duration:2.5s;
+}
+
+
+.nav1:hover{
+    font-size: 20px;
+    background-color: lightblue;
+}
+
+
+.div{
+    background-color:green;
+    padding: 10px;
+    border-radius: 4px;
+    width: 100%;
+    margin: 0;
+    
+
+}
+
+.head{
+    padding-top: 20px;
+}
+     
+     
+.Cola{
+        width: 120px;
+        height: 120px;
+        
+}
+     .l1{
+         width: 120px;
+        height: 120px;
+        
+     }
+     .div1{
+         display: flex;
+         justify-content: center;
+         text-align: center;
+     }
+     body{
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGoQ-fehBLegkIxqSx9a3O1qJjMiOZlRWmaQ&s") center center/cover no-repeat;
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     margin: 0;
+    padding: 0;
+     
+     }
+     h4{
+         background-color: green;
+     }
+     a{
+         background-color: lightgreen;
+         padding: 4px;
+         margin-top: 8px;
+         display: block;
+         text-decoration: none;
+         color: black;
+     }
+
+     a:hover{
+         padding: 10px;
+     }
+     
+     *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.class {
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: yellow;
+    color: black;
+    display: flex;
+    justify-content:center;
+    width: max-content;
+    margin: 10px auto;
+    padding: 10px;
+}
+.class:hover{
+    background-color: lightgreen; 
+    padding: 10px;
+}
+
+.r{
+    font-size: 18px;
+    border: 2px solid yellow;
+    background-color: green;
+    padding: 10px;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    
+}
+
+.re{
+    text-decoration: none;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: yellow;
+    color: black;
+    display: flex;
+    justify-content:center;
+    width: max-content;
+    margin: 10px auto;
+    padding: 10px;
+}
+.re:hover{
+    background-color: lightgreen; 
+    padding: 10px;
+}
+
+.footer{
+    position: fixed;
+    color: white;
+    background-color: black;
+    text-align: center;
+    font-size: 22px;
+    margin-top: 277px;
+    width: 100%; 
+}
